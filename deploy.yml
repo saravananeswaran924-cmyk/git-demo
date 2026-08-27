@@ -1,6 +1,6 @@
 ---
 - hosts: webservers
-  become: true
+  become: yes
 
   tasks:
     - name: Install Apache
